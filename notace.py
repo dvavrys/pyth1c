@@ -1,0 +1,1 @@
+Generátorování notace
