@@ -10,4 +10,3 @@ for i in range(velikost  -1,0, -1):
             pole[j], pole[j + 1] = pole[j + 1], pole[j]
 
 print(f"seřazené pole: {pole}")
-print({i})
