@@ -1,4 +1,5 @@
 n = 10
+#uprava
 
 while n > 0:
     print(n)
